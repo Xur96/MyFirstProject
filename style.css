@@ -16,7 +16,7 @@
     font-style: normal;
     font-display: swap;
 }
-/* Для телефонов */
+/* Для телефонов (существующий блок - не удаляем, дополняем ниже) */
 @media (max-width: 640px) {
     .menu {
         display: flex;
@@ -258,7 +258,7 @@ footer p {
     margin-bottom: 6%;
 }
 
-/* Адаптив */
+/* Адаптив для секции проектов (уже существующий) */
 @media (max-width: 640px) {
     #my_project {
         padding: 1.5rem;
@@ -312,3 +312,133 @@ footer p {
 #my_project #button2:hover::after {
     color: rgb(226, 142, 86);
 }
+
+/* ========== ДОБАВЛЕНА АДАПТИВНАЯ ВЕРСТКА ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ ========== */
+/* Ничего из существующего кода не удалено и не изменено, только добавлены новые правила */
+
+/* Планшеты и телефоны (ширина до 768px) */
+@media (max-width: 768px) {
+    /* Общие отступы и ширина для секций */
+    #about_me,
+    #skills,
+    #hobby {
+        width: calc(100% - 30px);
+        margin: 20px auto;
+        padding: 20px 20px;
+    }
+    
+    /* Заголовки */
+    h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        padding: 20px 15px !important;
+    }
+    
+    h2, h3 {
+        font-size: 1.4rem;
+    }
+    
+    /* Секция умений: вертикальное расположение */
+    #skills {
+        flex-direction: column;
+    }
+    #skills ul {
+        width: 100%;
+        padding: 15px;
+        text-align: center;
+    }
+    #skills li {
+        text-align: center;
+    }
+    
+    /* Секция хобби: убираем толстую левую границу, меняем на верхнюю */
+    #hobby {
+        border-left: none;
+        border-top: 6px solid #f0c0a0;
+        padding: 20px;
+    }
+    #hobby div {
+        text-align: center;
+        padding: 15px;
+    }
+    
+    /* Секция проектов: отступы и ширина */
+    #my_project {
+        width: calc(100% - 30px);
+        margin: 20px auto;
+    }
+    #my_project nav {
+        gap: 15px;
+    }
+    #my_project button {
+        padding: 1.2rem;
+    }
+    #my_project button h2 {
+        font-size: 1.2rem;
+    }
+    #my_project button p {
+        font-size: 0.9rem;
+    }
+    /* Уменьшаем фоновые цифры у кнопок на мобильных */
+    #my_project button::after {
+        font-size: 50px;
+        right: 10px;
+        bottom: 5%;
+    }
+    
+    /* Футер: ссылки и иконки */
+    footer #contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    footer a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: 8px 0;
+        font-size: 1rem;
+    }
+    /* Исправляем размер иконок в футере (исходный стиль .contact, img был max-width:1.5% - переопределяем) */
+    footer a img {
+        max-width: 24px;
+        width: auto;
+        height: auto;
+        margin-right: 8px;
+    }
+    footer h3 {
+        padding: 15px 10px;
+        margin: 0;
+        text-align: center;
+    }
+    footer p {
+        margin: 20px auto 15px;
+        text-align: center;
+        font-size: 0.8rem;
+    }
+}
+
+/* Очень маленькие телефоны (ширина до 480px) */
+@media (max-width: 480px) {
+    /* Еще уменьшаем отступы и шрифты */
+    #about_me,
+    #skills,
+    #hobby {
+        padding: 15px;
+        margin: 15px auto;
+    }
+    
+    p, li {
+        font-size: 0.9rem;
+    }
+    
+    #my_project button {
+        padding: 1rem;
+    }
+    
+    footer a img {
+        max-width: 20px;
+    }
+}
+/* ========== КОНЕЦ АДАПТИВНЫХ ДОБАВЛЕНИЙ ========== */
