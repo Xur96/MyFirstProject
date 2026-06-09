@@ -1,0 +1,145 @@
+/* шрифт JetBrains Mono */
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('fonts/jetbrainsmono/JetBrainsMono-Regular.woff2') format('woff2'),
+        url('fonts/jetbrainsmono/JetBrainsMono-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+/* шрифт Inter */
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/inter/Inter-Regular.woff2') format('woff2'),
+        url('fonts/inter/Inter-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    background-color: #111118;
+    color: #d5d5d5;
+}
+
+header {
+    background-color: 22222a;
+    left: 10%;
+}
+
+h2, h1, h3 {
+    font-family: 'JetBrains Mono', arial, sans-serif;
+}
+
+p, li {
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+header {
+    background-color: #22222a;
+    border-bottom: 4px solid #d96c2b;
+    margin: 0;   
+}
+header h1 {
+    margin: 0;
+    padding: 20px 30px;
+}
+
+
+.about_me {
+    background-color: #22222a;
+}
+
+a {
+    color: #d5d5d5;
+    font-family: 'Inter', Arial, sans-serif;
+    text-decoration: none;
+}
+
+.contact, img{
+    max-width: 1.5%;
+    height: auto;
+}
+
+footer {
+    background-color: #22222a;
+    border-top: 4px solid #d96c2b;
+    margin: 0;   
+}
+footer h3 {
+    margin: 0;
+    padding: 20px 30px;
+}
+footer a {
+    margin: 2%;
+}
+footer p {
+    color: dimgray;
+    margin-top: 5% ;
+    margin-left: 2%;
+    margin-bottom: 3%;
+}
+
+#about_me {
+    background-color: #22222a;
+    min-width: 50%;
+    max-width: calc(100%-10%); 
+    margin: 5% auto;
+    padding: 30px 40px;
+    border-radius: 0;
+    width: calc(100% - 20%);
+}
+
+#skills {
+    background-color: #22222a;
+    min-width: 50%;
+    max-width: calc(100%-10%); 
+    margin: 5% auto;
+    padding: 30px 40px;
+    border-radius: 0;
+    width: calc(100% - 20%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#skills ul {
+    flex: 2 1 250px;
+    padding: 20px;
+    text-align: left;
+    box-sizing: border-box;
+}
+#skills li {
+    padding: 5px 0;
+    text-align: left;
+    box-sizing: border-box;
+}
+#skills h2, 
+#skills hr {
+    width: 100%;
+}
+
+#hobby {
+    background-color: #22222a;
+    min-width: 50%;
+    max-width: calc(100%-10%); 
+    margin: 5% auto;
+    padding: 30px 40px;
+    border-radius: 0;
+    width: calc(100% - 20%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-left: 10px solid #f0c0a0;
+    padding-left: 30px;
+
+}
+#hobby h2, 
+#hobby hr {
+    width: 100%;
+}
+#hobby div {
+    flex: 2 1 250px;
+    padding: 20px;
+    text-align: left;
+    box-sizing: border-box;
+}
